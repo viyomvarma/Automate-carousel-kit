@@ -1,0 +1,13 @@
+{
+  "name": "news-carousel-kit",
+  "version": "0.1.0",
+  "description": "Turn news into on-brand Instagram and TikTok carousels: JSON in, 1080x1350 or 1080x1920 slides out.",
+  "license": "MIT",
+  "bin": { "carousel-render": "src/render.js" },
+  "scripts": {
+    "example": "node src/render.js examples/storm-post.json out/example",
+    "example:story": "node src/render.js examples/storm-post.json out/example-story --size story"
+  },
+  "dependencies": { "playwright": "^1.48.0" },
+  "engines": { "node": ">=18" }
+}

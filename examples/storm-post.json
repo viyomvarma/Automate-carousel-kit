@@ -1,0 +1,85 @@
+{
+ "story": "Thanksgiving storm cuts power to ~980k, delays Macy's parade for the first time ever, as Black Friday shoppers are already squeezed",
+ "slides": [
+  {
+   "type": "hook",
+   "tag": "ECONOMY",
+   "breaking": true,
+   "big": "1ST",
+   "bigColor": "gold",
+   "title": "A storm just postponed Macy's parade for the **first time ever**",
+   "sub": "Nearly a million lost power. Now it's Black Friday.",
+   "image": "images/parade.jpg",
+   "credit": "Rhododendrites, CC BY-SA 4.0"
+  },
+  {
+   "type": "content",
+   "tag": "THE PARADE",
+   "tagColor": "gold",
+   "title": "Balloons grounded until Saturday",
+   "body": [
+    "Gusts of up to **55 mph** were forecast. NYC bans the giant balloons once gusts pass 34 mph.",
+    "The 100th parade, with about 11,000 people, now runs **Saturday 28 Nov at 8:30 AM ET**. Last year drew a record 34.3M viewers."
+   ],
+   "bg": "images/parade.jpg"
+  },
+  {
+   "type": "content",
+   "tag": "WHAT HAPPENED",
+   "title": "Thanksgiving in the dark",
+   "body": [
+    "A nor'easter hit the East Coast on Thanksgiving. At its peak, more than **980,000** people in New York, Pennsylvania, New Jersey and elsewhere lost power.",
+    "Central Park had its wettest Thanksgiving on record."
+   ],
+   "stats": [
+    {
+     "value": "980K",
+     "label": "Without power",
+     "color": "down"
+    },
+    {
+     "value": "400+",
+     "label": "Flights cancelled",
+     "color": "down"
+    },
+    {
+     "value": "1,900+",
+     "label": "Flights delayed",
+     "color": "down"
+    }
+   ],
+   "image": "images/powercrew.jpg",
+   "credit": "Jacinta Quesada, FEMA (public domain)"
+  },
+  {
+   "type": "content",
+   "tag": "WHY IT MATTERS",
+   "tagColor": "neutral",
+   "title": "Shops lose their starting gun",
+   "body": [
+    "The parade is a huge holiday marketing moment for retailers. Now it lands in the middle of the Black Friday weekend.",
+    "The NRF expects about **183 million** shoppers this weekend and over **$1 trillion** in holiday sales."
+   ],
+   "source": "NPR, Forbes, Investing.com, The Traveler, Zacks",
+   "bg": "images/powercrew.jpg"
+  },
+  {
+   "type": "content",
+   "tag": "YOUR MONEY",
+   "tagColor": "up",
+   "title": "Shoppers are already squeezed",
+   "body": [
+    "With inflation and high petrol prices, many people plan **cheaper gifts for fewer people** this year.",
+    "No big storm hit to stocks has been reported. Wall Street's bigger worry: on Wednesday the Nasdaq was --14.2%-- below its record, in correction territory."
+   ],
+   "image": "images/blackfriday3.jpg",
+   "credit": "G. Edward Johnson, CC BY 4.0"
+  },
+  {
+   "type": "cta",
+   "title": "Market updates.\n**Every day.**",
+   "sub": "Follow so you don't miss what Black Friday sales reveal.",
+   "bg": "images/blackfriday3.jpg"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Market Pulse Daily",
+  "handle": "marketpulsedailyhq",
+  "logo": "logo.svg",
+  "followText": "FOLLOW",
+  "colors": {
+    "bg": "#0B0F14",
+    "fg": "#FFFFFF",
+    "muted": "#8A96A3",
+    "up": "#00C805",
+    "down": "#FF3B30",
+    "gold": "#FFC800",
+    "line": "#1E2731"
+  }
+}
