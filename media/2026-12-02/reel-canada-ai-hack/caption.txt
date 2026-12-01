@@ -1,0 +1,22 @@
+Canada cyberattack: AI hackers broke into the government and took at least 125,000 files 🔓
+
+On Monday night, Canada's government said hackers spent several weeks inside numerous systems, using AI tools that link, automate and repeat each stage of an attack. One target was a system for military export permits. The National Post reports at least 125,000 files were taken, an early estimate. PM Mark Carney confirmed "some data compromise", and some government websites are being taken offline to patch them.
+
+It's not just Canada. The UK says an attack on its welfare and pensions department was AI-enabled, Greece is investigating a suspected Chinese-led hack on its ministries, and banks in Ghana and South Korea's finance sector have been hit too. No country has been named for the Canada government hack.
+
+Why AI hacking changes things: a human tries one door at a time. An AI agent tries thousands, learns from each one and never sleeps.
+
+The money angle: last week CrowdStrike (CRWD) agreed to buy Zscaler (ZS) in an all-stock deal worth about $44bn, a 34% premium, pitched on keeping AI agents safe.
+
+If you invest, in the US or the UK: cybersecurity stocks are becoming one of the biggest spending stories of the AI boom, and every new AI cyberattack makes that case louder.
+
+Would you trust an AI agent with your bank login? Comment 👇
+
+Not financial advice.
+
+Follow @marketpulsedailyhq for market updates every day.
+
+Sources: Government of Canada statement (30 Nov 2026), CTV News, National Post (via Yahoo News), TechCrunch, Bloomberg, company announcements. Graphics are illustrations.
+Photos: Mark Carney, White House / Daniel Torok, public domain; Jay Chaudhry, BluBayou, CC0, via Wikimedia Commons. Flags: Wikimedia Commons, public domain.
+
+#cybersecurity #CrowdStrike #Canada #stockmarket #investing
