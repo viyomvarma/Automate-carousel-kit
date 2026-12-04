@@ -1,0 +1,21 @@
+RSA encryption and AI: US agencies warn about 1 big crack in internet security, and Bitcoin fell more than 10%.
+
+This week the most important lock on the internet became a market story.
+
+RSA is the maths behind online banking, secure websites and digital signatures. Multiplying two giant prime numbers is easy. Splitting the result back apart would take a normal computer billions of years.
+
+Monday: Anthropic published research, made with help from its own AI, on the newer "quantum-safe" locks. Wednesday: the White House cyber office, the NSA and CISA said AI companies had made discoveries that could affect "some cryptography currently in use", while stressing the impact is not immediate or widespread. Thursday: the Financial Times reported that RSA-2048, the version most of the internet relies on, has NOT been broken. But nobody has said which locks are affected.
+
+The gap is closing. In September researchers using AI tools cracked a smaller key, RSA-896, and experts say RSA-1024 is now within reach.
+
+Winners: companies selling quantum-safe security. Cloudflare moved its quantum-safe deadline forward from 2029 to 2027, and Google moved its own plan up to 2029.
+
+Losers: old hardware that can't be upgraded, and crypto. Bitcoin doesn't use RSA, it uses elliptic curve signatures, but that maths is in the same family, so it took the hit from the fear and dropped more than 10% on Thursday.
+
+If you invest in the UK or the US, cyber security just got a deadline. (Winners and losers are our read, not a prediction.)
+
+Would you trust your bank's encryption after reading this?
+
+Not financial advice. Sources: ONCD/NSA/CISA joint statement (2 Dec 2026), Financial Times, UK NCSC, Cloudflare, Google. Flags via Wikimedia Commons.
+
+#cybersecurity #encryption #bitcoin #quantumcomputing #investing
