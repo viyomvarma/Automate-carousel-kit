@@ -1,0 +1,17 @@
+Nvidia CEO Jensen Huang Senate hearing: chips smuggled into China, an affair, and a stock that moved just 0.2%.
+
+On Thursday 3 December, Jensen Huang sat in front of the US Senate Banking Committee for a hearing on America's AI chip export controls.
+
+Huang admitted that computers containing Nvidia chips are being smuggled into China. Senator Elizabeth Warren accused Nvidia of selling some of America's most sensitive technology to China and its military for years. Senator Ruben Gallego told him: "I think you sold out your country."
+
+Then there's the affair. In November Huang resigned as CEO after admitting a relationship with a Chinese businesswoman, Alice Huang. Eleven days later the board reinstated him. On Thursday he said he does not believe she is a spy, and that Nvidia did not break export law.
+
+Why can't Washington just stop the chips? They rarely go straight to China. They're billed through hubs like Singapore, packed inside ordinary servers, and resold through middlemen. Senators said Singapore was almost a quarter of Nvidia's sales. Huang called that impossible and said it's mainly a billing hub.
+
+If you invest in the UK or the US, does this hurt revenue? Not yet. Nvidia says it already stopped shipping its licensed data centre chips to China, and its biggest buyers are US tech giants building AI data centres. The real risks are tighter export rules for third countries, more investigations, and trust in the board.
+
+Do you think the US can actually stop the chips, or is this unstoppable?
+
+Not financial advice. Sources: Senate Banking Committee hearing (3 Dec 2026), Reuters, The Globe and Mail, Nvidia statements. Photos: Jensen Huang by Anders Eidesvik (CC BY-SA 4.0); Elizabeth Warren official portrait and Ruben Gallego by the US Senate Photographic Studio (public domain); flags via Wikimedia Commons.
+
+#nvidia #jensenhuang #stockmarket #investing #china
