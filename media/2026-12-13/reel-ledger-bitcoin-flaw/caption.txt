@@ -1,0 +1,24 @@
+Ledger bitcoin wallet flaw: some Ledger users have been told to move their bitcoin now. Here's who is at risk and what to do.
+
+Ledger, the biggest maker of hardware crypto wallets, has confirmed a bug in older versions of its Bitcoin app. In some cases it could leak the private keys behind a wallet. Researchers say 22 addresses have already been emptied this month.
+
+Who's at risk? Only Taproot addresses, the ones that start with "bc1p". Addresses starting with bc1q, 1 or 3 are not affected, and your 24-word recovery phrase is safe.
+
+How big is this? Galaxy Research estimates over $50 million of bitcoin sits in addresses that could be exposed.
+
+Is it fixed? An app update closed the hole in November. But a key that was already created doesn't change. That's why Ledger says: update the Bitcoin app, then send any Taproot coins to a fresh address, ideally from a new recovery phrase.
+
+If you invest in crypto in the UK or the US, here's what to watch:
+- Whether more drained wallets show up as researchers dig.
+- Fake "Ledger support" emails and texts. They always follow news like this.
+- Whether other wallet makers check their own Taproot code.
+
+Golden rule: never type your recovery phrase into a website, an app or a reply to an email. Ledger will never ask for it.
+
+This is not financial advice, just what to watch and why it matters.
+
+Where do you keep your crypto: on an exchange or on a hardware wallet? Tell me below, and send this to a friend who owns a Ledger.
+
+Sources: Ledger, Galaxy Research, The Block, Decrypt, crypto.news.
+
+#bitcoin #crypto #ledger #cryptonews #investing
