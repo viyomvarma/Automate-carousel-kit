@@ -1,0 +1,22 @@
+Nestlé hack: hackers want $80 million in bitcoin from the maker of KitKat and Nescafé, or they say they'll leak the data by Boxing Day (26 Dec).
+
+Here's what we actually know.
+
+Nestlé confirmed on Thursday that outsiders got into its systems and took some data: staff information, plus some customer and partner data. It says the incident is contained and its business is running normally.
+
+The gang behind the ransom note claims it took about 51GB, including ID photos and payment logs. Nestlé hasn't confirmed those details, so treat them as claims for now. A second group separately posted what it says are almost a million staff account records.
+
+If Nestlé paid $80M, it would be the biggest crypto ransom on record. The previous high was $75M in 2024.
+
+Does this affect you?
+If you've ever signed up to a Nestlé brand (KitKat, Nescafé, Nespresso, Purina and many more), expect fake emails and texts asking you to "verify your details". Don't click the link. Go to the brand's own site or app instead.
+
+If you invest, in the UK or the US: Nestlé is one of the biggest food companies in the world and sits in plenty of global funds. For now it says operations are normal. The number to watch is how many customers were actually hit, because that decides how big the clean-up bill gets.
+
+This is news, not financial advice.
+
+Sources: Nestlé statement, SecurityWeek, BleepingComputer, The Block, Help Net Security.
+
+Would you pay up, or call their bluff? Tell me in the comments 👇
+
+#nestle #cybersecurity #bitcoin #stockmarket #investing
