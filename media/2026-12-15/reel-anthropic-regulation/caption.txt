@@ -1,0 +1,21 @@
+Anthropic's CEO says nobody fully understands how AI works. Honest warning, or a way to lock out smaller rivals?
+
+What he said:
+Dario Amodei runs Anthropic, the company behind the Claude chatbot. On CBS's 60 Minutes on Sunday, he said of today's AI models: "We don't know how they work." In a 1 December essay, he asked for mandatory AI audits and the power for government to block new models.
+
+The pushback:
+Andrew Ng, who co-founded Google Brain (Google's AI research lab), says AI safety has been used as a weapon against open AI models, the free kind anyone can download and run. He didn't name a company. David Sacks, a White House AI adviser, called Anthropic's plan "regulatory capture": rules that end up protecting the biggest players.
+
+Why rules can favour giants:
+Following rules costs roughly the same for a trillion-dollar company as for a five-person startup. Giants can absorb it. Small rivals often can't. Supporters say real risks need real rules anyway.
+
+If you're an individual investor:
+Anthropic listed its shares in November. Today, up to 303 million shares unlock, worth about $36 billion, so early investors and staff can sell for the first time. Big unlocks can add selling pressure. New AI rules could also reshape who wins: Anthropic, OpenAI, Google or Meta.
+
+This is news, not financial advice. Nobody knows where the price goes next.
+
+Sources: CBS 60 Minutes, Anthropic, Axios, Fortune, Android Headlines, company filings, market data. Photos: TechCrunch (Dario Amodei, Andrew Ng), CC BY 2.0 via Wikimedia Commons; David Sacks, public domain. Anthropic logo: Wikimedia Commons.
+
+Real danger, or clever moat? Would you trust AI rules that the biggest AI companies helped write? Tell me below 👇
+
+#anthropic #ai #claude #stockmarket #investing
